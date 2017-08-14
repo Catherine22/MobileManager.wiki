@@ -9,7 +9,7 @@
 2. manifest 里指定 Activity 的configChanges属性。
 3. 用 ViewStub 推迟对象创建，详见[参考2]
 4. 尽可能让布局“扁平”，用 merge 标签取代新的父 layout。
-5. 两个分析布局的工具：Hierarchy Viewer 和 layoutopt。
+5. 两个分析布局的工具：Hierarchy Viewer 和 lint。
 
 ### 线程改善
 1. UI 线程不做文件和网络访问。
