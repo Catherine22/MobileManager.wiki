@@ -2,12 +2,14 @@
 1. SparseArray 取代 HashMap。
 2. 迭代中减少创建对象，递归算法优化。
 3. 减少类型转换，尽量使用单一类型，保持类型一致。也有转换类型后带来性能提升的情况，见机行事。
-4. Java 内存模型见 [参考1]
+4. Java 内存模型见[参考1]
 
 ### 从 UI 出发
 1. ReleativeLayout 取代 LinearLayout。
 2. manifest 里指定 Activity 的configChanges属性。
 3. 用 ViewStub 推迟对象创建，详见[参考2]
+4. 尽可能让布局“扁平”，用 merge 标签取代新的父 layout。
+5. 两个分析布局的工具：Hierarchy Viewer 和 layoutopt。
 
 ### 线程改善
 1. UI 线程不做文件和网络访问。
@@ -31,7 +33,7 @@
 1. 把运算代价高的结果缓存。
 2. 减少内存是大原则。
 3. 用 DDMS 视图查看线程。
-4. 用 traceView 
+4. 用 TraceView 
 
 [参考1]:<https://www.ibm.com/developerworks/cn/java/java-lo-concurrenthashmap/index.html>
 [参考2]:<http://www.androidchina.net/2485.html>
