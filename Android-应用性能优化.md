@@ -2,12 +2,12 @@
 1. SparseArray 取代 HashMap。
 2. 迭代中减少创建对象，递归算法优化。
 3. 减少类型转换，尽量使用单一类型，保持类型一致。也有转换类型后带来性能提升的情况，见机行事。
-4. Java 内存模型见[参考1]
+4. Java 内存模型见 [参考1]
 
 ### 从 UI 出发
 1. ReleativeLayout 取代 LinearLayout。
 2. manifest 里指定 Activity 的configChanges属性。
-3. 用 ViewStub 推迟对象创建。 [参考2]
+3. 用 ViewStub 推迟对象创建，详见[参考2]
 
 ### 线程改善
 1. UI 线程不做文件和网络访问。
