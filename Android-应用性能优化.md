@@ -16,7 +16,9 @@
 2. 开发时使用 strictMode 类检测。 
 3. 一般来说，避免从不同的线程访问同一个对象。
 4. 假设在 Activity 中创建一个新线程，线程内有该 Activity 的引用，一旦 Activity 被销毁且线程还在运行时，可能造成内存外泄，可在 Activity 的 onStop 或 onDestory 状态时调用线程的 cancel()。
-5. 线程间通信见[参考3]
+5. AsyncTask 不写在 Activity 或 Fragment 内部类，因为有可能 Activity 或 Fragment 被释放时，该 AsyncTask 扔在执行，导致内存外泄。
+6. 与 UI 交互用 AsyncTask ，不涉及 UI 操作用 HandlerThread ，同时要运行一堆线程做简单的工作用 ThreadPool ， 监听 Intent 或放置背景执行用 IntentService。
+
 
 ### SQLite 优化
 1. 用 DatabaseUtils 类提升效能。
@@ -36,4 +38,3 @@
 
 [参考1]:<https://www.ibm.com/developerworks/cn/java/java-lo-concurrenthashmap/index.html>
 [参考2]:<http://www.androidchina.net/2485.html>
-[参考3]:<https://www.safaribooksonline.com/library/view/efficient-android-threading/9781449364120/ch04.html>
