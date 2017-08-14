@@ -6,7 +6,7 @@
 
 ### 从 UI 出发
 1. ReleativeLayout 取代 LinearLayout。
-2. manifest 里指定 Activity 的configChanges属性。
+2. manifest 里指定 Activity 的 configChanges 属性。
 3. 用 ViewStub 推迟对象创建，详见[参考2]
 4. 尽可能让布局“扁平”，用 merge 标签取代新的父 layout。
 5. 两个分析布局的工具：Hierarchy Viewer 和 lint。
@@ -26,13 +26,13 @@
 
 ### CPU 缓存
 1. 处理大量数据时，尽可能用小的数据类型，比如 short 取代 int， 用 float 取代 double。
-2. 顺序访问而不是随机访问，最大限度重用已在缓存重的数据。
+2. 顺序访问而不是随机访问，最大限度重复使用已在缓存中的数据。
 
 
 ### 其它
 1. 把运算代价高的结果缓存。
 2. 减少内存是大原则。
-3. 用 DDMS 和 TraceView 视图查看线程。
+3. 用 DDMS 的 TraceView 视图查看线程。
 
 [参考1]:<https://www.ibm.com/developerworks/cn/java/java-lo-concurrenthashmap/index.html>
 [参考2]:<http://www.androidchina.net/2485.html>
