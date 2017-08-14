@@ -32,8 +32,7 @@
 ### 其它
 1. 把运算代价高的结果缓存。
 2. 减少内存是大原则。
-3. 用 DDMS 视图查看线程。
-4. 用 TraceView 
+3. 用 DDMS 和 TraceView 视图查看线程。
 
 [参考1]:<https://www.ibm.com/developerworks/cn/java/java-lo-concurrenthashmap/index.html>
 [参考2]:<http://www.androidchina.net/2485.html>
