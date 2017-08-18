@@ -5,7 +5,7 @@
 4. Java 内存模型见[参考1]
 
 ### 从 UI 出发
-1. ReleativeLayout 取代 LinearLayout。
+1. RelativeLayout 取代 LinearLayout。
 2. manifest 里指定 Activity 的 configChanges 属性。
 3. 用 ViewStub 推迟对象创建，详见[参考2]
 4. 尽可能让布局“扁平”，用 merge 标签取代新的父 layout。
